@@ -1,2 +1,21 @@
-# AI-Security
-AI Security
+# AI Security
+
+Field notes, prompts, and references for using AI in security operations and evaluating the security of AI systems.
+
+> [!IMPORTANT]
+> **TLP:CLEAR**
+>
+> All included data was obtained from publicly available sources.
+
+## Posted today
+
+No entries have been published yet.
+
+## Sections
+
+- [01 AI in the SOC](01%20AI%20in%20the%20SOC/) covers analyst prompts, AI agent ideas and configurations, public-source research, secret exposure monitoring, and traffic anomaly analysis.
+- [02 AI Pentesting](02%20AI%20Pentesting/) organizes attack categories, prompts for checking security controls, and references for authorized AI security assessments.
+
+## Entry format
+
+Each entry lists its **Published** and **Last updated** dates in `YYYY-MM-DD` format and links to the verified primary sources behind its claims.

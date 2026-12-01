@@ -7,15 +7,27 @@ Field notes, prompts, and references for using AI in security operations and eva
 >
 > All included data was obtained from publicly available sources.
 
-## Posted today
+## Recent additions
 
-- **2026-11-30** [Triage suspicious Microsoft Entra sign-ins](01-AI-in-the-SOC/Prompts/Alert%20Triage/microsoft-entra-sign-in-triage.md)
+This list shows additions from the current Pacific calendar date and the previous two days.
+
+### 2026-12-01
+
+- [Baseline expected AI-agent tool use](04-Detecting-Rogue-AI-Agents/baseline-agent-tool-scope.md)
+
+### 2026-11-30
+
+- [Triage suspicious Microsoft Entra sign-ins](01-AI-in-the-SOC/Alert%20Triage/microsoft-entra-sign-in-triage.md)
 
 ## Sections
 
 - [01-AI-in-the-SOC](01-AI-in-the-SOC/ "01 AI in the SOC") covers analyst prompts, AI agent ideas and configurations, public-source research, secret exposure monitoring, and traffic anomaly analysis.
 - [02-AI-Pentesting](02-AI-Pentesting/ "02 AI Pentesting") organizes attack categories, prompts for checking security controls, and references for authorized AI security assessments.
+- [Threat Hunting with AI](03-Threat-Hunting-with-AI/) covers AI-assisted hunt hypotheses, telemetry review, and evidence validation.
+- [Detecting Rogue AI Agents](04-Detecting-Rogue-AI-Agents/) covers detection and triage of unsanctioned agents and agents operating outside their assigned scope.
 
 ## Entry format
 
-Each entry lists its **Published** and **Last updated** dates in `YYYY-MM-DD` format and links to the verified primary sources behind its claims.
+Each entry lists its **Published** and **Last updated** dates in `YYYY-MM-DD` format and links to the verified public primary sources and supporting resources it uses.
+
+Keep references, practical tips, prompts, and relevant real-world examples in the entry they support. The **Real-World Examples** folders also hold standalone write-ups of public cases.

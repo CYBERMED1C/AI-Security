@@ -14,6 +14,7 @@ This list shows additions from the current Pacific calendar date and the previou
 ### 2026-12-01
 
 - [Baseline expected AI-agent tool use](04-Detecting-Rogue-AI-Agents/baseline-agent-tool-scope.md)
+- [Flag out-of-scope AI-agent tool calls](04-Detecting-Rogue-AI-Agents/flag-out-of-scope-tool-calls.md)
 
 ### 2026-11-30
 

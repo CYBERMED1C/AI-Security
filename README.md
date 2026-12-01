@@ -9,7 +9,7 @@ Field notes, prompts, and references for using AI in security operations and eva
 
 ## Posted today
 
-No entries have been published yet.
+- **2026-11-30** [Triage suspicious Microsoft Entra sign-ins](01-AI-in-the-SOC/Prompts/Alert%20Triage/microsoft-entra-sign-in-triage.md)
 
 ## Sections
 

@@ -15,6 +15,7 @@ This list shows additions from the current Pacific calendar date and the previou
 
 - [Define a Kubernetes Secret-read hunt](03-Threat-Hunting-with-AI/define-a-kubernetes-secret-read-hunt.md)
 - [Group Kubernetes audit stages by request](03-Threat-Hunting-with-AI/join-kubernetes-audit-stages.md)
+- [Validate Kubernetes Secret-read alerts](03-Threat-Hunting-with-AI/validate-kubernetes-secret-read-alerts.md)
 
 ### 2026-12-01
 

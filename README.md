@@ -11,6 +11,10 @@ Field notes, prompts, and references for using AI in security operations and eva
 
 This list shows additions from the current Pacific calendar date and the previous two days.
 
+### 2026-12-02
+
+- [Define a Kubernetes Secret-read hunt](03-Threat-Hunting-with-AI/define-a-kubernetes-secret-read-hunt.md)
+
 ### 2026-12-01
 
 - [Baseline expected AI-agent tool use](04-Detecting-Rogue-AI-Agents/baseline-agent-tool-scope.md)

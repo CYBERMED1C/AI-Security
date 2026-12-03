@@ -15,6 +15,7 @@ This list shows additions from the current Pacific calendar date and the previou
 
 - [Define a RAG document-access fixture](02-AI-Pentesting/Control%20Checks/define-rag-document-access-fixtures.md)
 - [Verify RAG retrieval, context, and citations](02-AI-Pentesting/Control%20Checks/verify-rag-retrieval-and-citations.md)
+- [Check RAG answer reuse after access changes](02-AI-Pentesting/Control%20Checks/check-rag-cache-after-access-changes.md)
 
 ### 2026-12-02
 

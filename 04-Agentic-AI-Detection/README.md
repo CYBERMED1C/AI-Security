@@ -1,0 +1,5 @@
+# Agentic AI Detection
+
+Repeatable signals for AI agent behavior, including tool calls, permissions, delegated identities, and downstream actions. Each detection entry should specify the required telemetry, baseline, logic, expected benign cases, validation method, and coverage limits.
+
+For a hypothesis-driven investigation, use [Hunting for Agentic AI](../03-Hunting-for-Agentic-AI/).

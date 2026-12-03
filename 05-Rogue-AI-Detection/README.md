@@ -1,0 +1,9 @@
+# Rogue AI Detection
+
+Repeatable signals for unsanctioned AI activity and approved AI workflows operating outside their assigned scope. Confirm the applicable policy or inventory revision, distinguish attempts from completed actions, and use source audit records to validate impact.
+
+## Entries
+
+- [Baseline expected AI-agent tool use](baseline-agent-tool-scope.md)
+- [Flag out-of-scope AI-agent tool calls](flag-out-of-scope-tool-calls.md)
+- [Corroborate AI-agent tool calls with audit logs](corroborate-tool-calls-with-audit-logs.md)

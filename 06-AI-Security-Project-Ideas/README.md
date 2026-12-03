@@ -1,0 +1,7 @@
+# AI Security Project Ideas
+
+Buildable ideas that support hunting with AI or finding and detecting rogue and agentic AI. Add roughly one idea every three Pacific calendar days as part of the scheduled update. Each idea should include a goal, safe inputs, a small first version, and a measurable completion check.
+
+## Ideas
+
+- [Agent tool-scope drift detector](agent-tool-scope-drift-detector.md)

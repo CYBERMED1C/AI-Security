@@ -1,43 +1,45 @@
-# AI Security
+# AI Security — Version 2.0
 
-Field notes, prompts, and references for using AI in security operations and evaluating the security of AI systems.
+A practical field guide to hunting with AI and finding, investigating, and detecting rogue and agentic AI activity.
 
 > [!IMPORTANT]
-> **TLP:CLEAR**
->
-> All included data was obtained from publicly available sources.
+> **TLP:CLEAR** — This public repository uses public sources and synthetic examples. Do not add credentials, private telemetry, or identifying infrastructure details.
+
+## Focus areas
+
+| Section | What belongs here |
+| --- | --- |
+| [How to Hunt with AI](01-How-to-Hunt-with-AI/) | Use AI to frame defensive hypotheses, review approved telemetry, and verify findings against source events. |
+| [Hunting for Rogue AI](02-Hunting-for-Rogue-AI/) | Proactive hunts for unsanctioned AI systems or AI activity outside approved scope. |
+| [Hunting for Agentic AI](03-Hunting-for-Agentic-AI/) | Proactive hunts for AI agents, their identities, tool use, and actions across approved telemetry. |
+| [Agentic AI Detection](04-Agentic-AI-Detection/) | Repeatable signals and validation methods for agent behavior, tool calls, and permissions. |
+| [Rogue AI Detection](05-Rogue-AI-Detection/) | Repeatable signals for unapproved AI activity or approved agents acting outside their assigned scope. |
+| [AI Security Project Ideas](06-AI-Security-Project-Ideas/) | Small, buildable projects that support the five focus areas. |
+
+Here, **hunting** means a time-bounded, hypothesis-driven investigation. **Detection** means a repeatable signal or rule with a documented validation path. **Rogue** describes activity without approval or outside approved scope; **agentic** describes AI systems that can take actions through tools or workflows. An entry may relate to more than one area, but it has one home and can link to related work.
 
 ## Recent additions
 
-This list shows additions from the current Pacific calendar date and the previous two days.
+This index covers the current Pacific calendar date and the previous two days. Published dates remain with entries when they move.
 
 ### 2026-12-03
 
-- [Define a RAG document-access fixture](02-AI-Pentesting/Control%20Checks/define-rag-document-access-fixtures.md)
-- [Verify RAG retrieval, context, and citations](02-AI-Pentesting/Control%20Checks/verify-rag-retrieval-and-citations.md)
-- [Check RAG answer reuse after access changes](02-AI-Pentesting/Control%20Checks/check-rag-cache-after-access-changes.md)
+- [Project idea: Agent tool-scope drift detector](06-AI-Security-Project-Ideas/agent-tool-scope-drift-detector.md)
 
 ### 2026-12-02
 
-- [Define a Kubernetes Secret-read hunt](03-Threat-Hunting-with-AI/define-a-kubernetes-secret-read-hunt.md)
-- [Group Kubernetes audit stages by request](03-Threat-Hunting-with-AI/join-kubernetes-audit-stages.md)
-- [Validate Kubernetes Secret-read alerts](03-Threat-Hunting-with-AI/validate-kubernetes-secret-read-alerts.md)
+- [Define a Kubernetes Secret-read hunt](01-How-to-Hunt-with-AI/define-a-kubernetes-secret-read-hunt.md)
+- [Group Kubernetes audit stages by request](01-How-to-Hunt-with-AI/join-kubernetes-audit-stages.md)
+- [Validate Kubernetes Secret-read alerts](01-How-to-Hunt-with-AI/validate-kubernetes-secret-read-alerts.md)
 
 ### 2026-12-01
 
-- [Baseline expected AI-agent tool use](04-Detecting-Rogue-AI-Agents/baseline-agent-tool-scope.md)
-- [Flag out-of-scope AI-agent tool calls](04-Detecting-Rogue-AI-Agents/flag-out-of-scope-tool-calls.md)
-- [Corroborate AI-agent tool calls with audit logs](04-Detecting-Rogue-AI-Agents/corroborate-tool-calls-with-audit-logs.md)
+- [Baseline expected AI-agent tool use](05-Rogue-AI-Detection/baseline-agent-tool-scope.md)
+- [Flag out-of-scope AI-agent tool calls](05-Rogue-AI-Detection/flag-out-of-scope-tool-calls.md)
+- [Corroborate AI-agent tool calls with audit logs](05-Rogue-AI-Detection/corroborate-tool-calls-with-audit-logs.md)
 
-## Sections
+## Publishing workflow
 
-- [01-AI-in-the-SOC](01-AI-in-the-SOC/ "01 AI in the SOC") covers analyst prompts, AI agent ideas and configurations, public-source research, secret exposure monitoring, and traffic anomaly analysis.
-- [02-AI-Pentesting](02-AI-Pentesting/ "02 AI Pentesting") organizes attack categories, prompts for checking security controls, and references for authorized AI security assessments.
-- [Threat Hunting with AI](03-Threat-Hunting-with-AI/) covers AI-assisted hunt hypotheses, telemetry review, and evidence validation.
-- [Detecting Rogue AI Agents](04-Detecting-Rogue-AI-Agents/) covers detection and triage of unsanctioned agents and agents operating outside their assigned scope.
+The scheduled update runs at 2:00 a.m. Pacific and publishes three distinct entries per date, one verified entry per push. Each date focuses on one of the five hunting or detection areas. About every three days, one of those entries is an implementable project idea in the project ideas section. The idea should connect to the day's focus and include a goal, inputs, build steps, and a clear completion check.
 
-## Entry format
-
-Each entry lists its **Published** and **Last updated** dates in `YYYY-MM-DD` format and links to the verified public primary sources and supporting resources it uses.
-
-Keep references, practical tips, prompts, and relevant real-world examples in the entry they support. The **Real-World Examples** folders also hold standalone write-ups of public cases.
+Use public primary sources for factual claims, cite them near the claim, and mark inferences and synthetic examples. Keep hunts and triage read-only, validate source events before describing impact, and use only approved telemetry. Each entry records **Published** and **Last updated** dates in `YYYY-MM-DD` format. The rolling index above retains links for three Pacific calendar dates; older entries stay in their sections.

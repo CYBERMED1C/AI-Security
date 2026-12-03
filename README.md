@@ -11,6 +11,10 @@ Field notes, prompts, and references for using AI in security operations and eva
 
 This list shows additions from the current Pacific calendar date and the previous two days.
 
+### 2026-12-03
+
+- [Define a RAG document-access fixture](02-AI-Pentesting/Control%20Checks/define-rag-document-access-fixtures.md)
+
 ### 2026-12-02
 
 - [Define a Kubernetes Secret-read hunt](03-Threat-Hunting-with-AI/define-a-kubernetes-secret-read-hunt.md)
@@ -22,10 +26,6 @@ This list shows additions from the current Pacific calendar date and the previou
 - [Baseline expected AI-agent tool use](04-Detecting-Rogue-AI-Agents/baseline-agent-tool-scope.md)
 - [Flag out-of-scope AI-agent tool calls](04-Detecting-Rogue-AI-Agents/flag-out-of-scope-tool-calls.md)
 - [Corroborate AI-agent tool calls with audit logs](04-Detecting-Rogue-AI-Agents/corroborate-tool-calls-with-audit-logs.md)
-
-### 2026-11-30
-
-- [Triage suspicious Microsoft Entra sign-ins](01-AI-in-the-SOC/Alert%20Triage/microsoft-entra-sign-in-triage.md)
 
 ## Sections
 

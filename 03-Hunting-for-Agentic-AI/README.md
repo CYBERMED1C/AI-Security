@@ -3,3 +3,7 @@
 Proactive investigations that discover AI agents and reconstruct their identities, workflows, tool calls, and downstream actions from approved records. A hunt should name its hypothesis, time window, expected behavior, evidence sources, and validation steps.
 
 Put hunt plans and case studies here. Place reusable signals in [Agentic AI Detection](../04-Agentic-AI-Detection/).
+
+## Entries
+
+- [Scope a hunt for Microsoft Entra agent activity](scope-an-entra-agent-activity-hunt.md)

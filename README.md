@@ -26,6 +26,7 @@ This index covers the current Pacific calendar date and the previous two days. P
 
 - [Scope a hunt for Microsoft Entra agent activity](03-Hunting-for-Agentic-AI/scope-an-entra-agent-activity-hunt.md)
 - [Link Entra agent sign-ins to Microsoft Graph requests](03-Hunting-for-Agentic-AI/link-entra-agent-sign-ins-to-graph-requests.md)
+- [Validate outcomes of linked Microsoft Graph requests](03-Hunting-for-Agentic-AI/validate-linked-microsoft-graph-actions.md)
 
 ### 2026-12-03
 

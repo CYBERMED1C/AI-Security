@@ -22,6 +22,10 @@ Here, **hunting** means a time-bounded, hypothesis-driven investigation. **Detec
 
 This index covers the current Pacific calendar date and the previous two days. Published dates remain with entries when they move.
 
+### 2026-12-05
+
+- [Scope a hunt for unapproved AI web activity](02-Hunting-for-Rogue-AI/scope-an-unapproved-ai-web-activity-hunt.md)
+
 ### 2026-12-04
 
 - [Scope a hunt for Microsoft Entra agent activity](03-Hunting-for-Agentic-AI/scope-an-entra-agent-activity-hunt.md)
@@ -31,12 +35,6 @@ This index covers the current Pacific calendar date and the previous two days. P
 ### 2026-12-03
 
 - [Project idea: Agent tool-scope drift detector](06-AI-Security-Project-Ideas/agent-tool-scope-drift-detector.md)
-
-### 2026-12-02
-
-- [Define a Kubernetes Secret-read hunt](01-How-to-Hunt-with-AI/define-a-kubernetes-secret-read-hunt.md)
-- [Group Kubernetes audit stages by request](01-How-to-Hunt-with-AI/join-kubernetes-audit-stages.md)
-- [Validate Kubernetes Secret-read alerts](01-How-to-Hunt-with-AI/validate-kubernetes-secret-read-alerts.md)
 
 ## Publishing workflow
 

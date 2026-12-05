@@ -25,6 +25,7 @@ This index covers the current Pacific calendar date and the previous two days. P
 ### 2026-12-05
 
 - [Scope a hunt for unapproved AI web activity](02-Hunting-for-Rogue-AI/scope-an-unapproved-ai-web-activity-hunt.md)
+- [Validate network evidence for an AI app hunt](02-Hunting-for-Rogue-AI/validate-ai-app-network-evidence.md)
 
 ### 2026-12-04
 

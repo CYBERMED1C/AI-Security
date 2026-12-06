@@ -22,6 +22,10 @@ Here, **hunting** means a time-bounded, hypothesis-driven investigation. **Detec
 
 This index covers the current Pacific calendar date and the previous two days. Published dates remain with entries when they move.
 
+### 2026-12-06
+
+- [Detect repeated AI-agent tool failures](04-Agentic-AI-Detection/detect-repeated-agent-tool-failures.md)
+
 ### 2026-12-05
 
 - [Scope a hunt for unapproved AI web activity](02-Hunting-for-Rogue-AI/scope-an-unapproved-ai-web-activity-hunt.md)
@@ -33,10 +37,6 @@ This index covers the current Pacific calendar date and the previous two days. P
 - [Scope a hunt for Microsoft Entra agent activity](03-Hunting-for-Agentic-AI/scope-an-entra-agent-activity-hunt.md)
 - [Link Entra agent sign-ins to Microsoft Graph requests](03-Hunting-for-Agentic-AI/link-entra-agent-sign-ins-to-graph-requests.md)
 - [Validate outcomes of linked Microsoft Graph requests](03-Hunting-for-Agentic-AI/validate-linked-microsoft-graph-actions.md)
-
-### 2026-12-03
-
-- [Project idea: Agent tool-scope drift detector](06-AI-Security-Project-Ideas/agent-tool-scope-drift-detector.md)
 
 ## Publishing workflow
 

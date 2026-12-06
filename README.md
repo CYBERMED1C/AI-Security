@@ -25,6 +25,7 @@ This index covers the current Pacific calendar date and the previous two days. P
 ### 2026-12-06
 
 - [Detect repeated AI-agent tool failures](04-Agentic-AI-Detection/detect-repeated-agent-tool-failures.md)
+- [Detect duplicate effects from one AI-agent action](04-Agentic-AI-Detection/detect-duplicate-agent-action-effects.md)
 
 ### 2026-12-05
 

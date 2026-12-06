@@ -5,3 +5,4 @@ Buildable ideas that support hunting with AI or finding and detecting rogue and 
 ## Ideas
 
 - [Agent tool-scope drift detector](agent-tool-scope-drift-detector.md)
+- [Agent retry evidence checker](agent-retry-evidence-checker.md)

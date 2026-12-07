@@ -25,6 +25,7 @@ This index covers the current Pacific calendar date and the previous two days. P
 ### 2026-12-07
 
 - [Detect unapproved local inference process starts](05-Rogue-AI-Detection/detect-unapproved-local-inference-processes.md)
+- [Detect local inference listeners outside approved scope](05-Rogue-AI-Detection/detect-local-inference-listener-scope.md)
 
 ### 2026-12-06
 

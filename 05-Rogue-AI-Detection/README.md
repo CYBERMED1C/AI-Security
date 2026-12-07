@@ -8,3 +8,4 @@ Repeatable signals for unsanctioned AI activity and approved AI workflows operat
 - [Flag out-of-scope AI-agent tool calls](flag-out-of-scope-tool-calls.md)
 - [Corroborate AI-agent tool calls with audit logs](corroborate-tool-calls-with-audit-logs.md)
 - [Detect unapproved local inference process starts](detect-unapproved-local-inference-processes.md)
+- [Detect local inference listeners outside approved scope](detect-local-inference-listener-scope.md)

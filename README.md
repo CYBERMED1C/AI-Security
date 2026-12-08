@@ -25,6 +25,7 @@ This index covers the current Pacific calendar date and the previous two days. P
 ### 2026-12-08
 
 - [Scope an AI-assisted Bedrock invocation hunt](01-How-to-Hunt-with-AI/scope-an-ai-assisted-bedrock-invocation-hunt.md)
+- [Align Bedrock invocation metrics for a hunt](01-How-to-Hunt-with-AI/align-bedrock-invocation-metric-evidence.md)
 
 ### 2026-12-07
 

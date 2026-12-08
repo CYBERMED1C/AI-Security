@@ -9,3 +9,4 @@ Use AI to develop a defensive hunt hypothesis, identify the minimum approved tel
 - [Validate Kubernetes Secret-read alerts](validate-kubernetes-secret-read-alerts.md)
 - [Scope an AI-assisted Bedrock invocation hunt](scope-an-ai-assisted-bedrock-invocation-hunt.md)
 - [Align Bedrock invocation metrics for a hunt](align-bedrock-invocation-metric-evidence.md)
+- [Corroborate a Bedrock invocation spike with audit evidence](corroborate-bedrock-invocation-spikes-with-audit-evidence.md)

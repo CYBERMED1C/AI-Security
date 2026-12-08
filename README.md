@@ -22,6 +22,10 @@ Here, **hunting** means a time-bounded, hypothesis-driven investigation. **Detec
 
 This index covers the current Pacific calendar date and the previous two days. Published dates remain with entries when they move.
 
+### 2026-12-08
+
+- [Scope an AI-assisted Bedrock invocation hunt](01-How-to-Hunt-with-AI/scope-an-ai-assisted-bedrock-invocation-hunt.md)
+
 ### 2026-12-07
 
 - [Detect unapproved local inference process starts](05-Rogue-AI-Detection/detect-unapproved-local-inference-processes.md)
@@ -33,12 +37,6 @@ This index covers the current Pacific calendar date and the previous two days. P
 - [Detect repeated AI-agent tool failures](04-Agentic-AI-Detection/detect-repeated-agent-tool-failures.md)
 - [Detect duplicate effects from one AI-agent action](04-Agentic-AI-Detection/detect-duplicate-agent-action-effects.md)
 - [Project idea for an agent retry evidence checker](06-AI-Security-Project-Ideas/agent-retry-evidence-checker.md)
-
-### 2026-12-05
-
-- [Scope a hunt for unapproved AI web activity](02-Hunting-for-Rogue-AI/scope-an-unapproved-ai-web-activity-hunt.md)
-- [Validate network evidence for an AI app hunt](02-Hunting-for-Rogue-AI/validate-ai-app-network-evidence.md)
-- [Verify upload outcomes during an AI app hunt](02-Hunting-for-Rogue-AI/verify-ai-upload-outcomes.md)
 
 ## Publishing workflow
 

@@ -30,6 +30,10 @@ A **hunt** is a focused investigation of past activity. A **detection** is a rul
 
 This index covers the current Pacific calendar date and the previous two days. Older entries remain in their sections with their original Published dates.
 
+### 2026-12-10
+
+- [Hunt for unexpected AI-agent handoffs](03-Hunting-for-Agentic-AI/hunt-for-unexpected-agent-handoffs.md)
+
 ### 2026-12-09
 
 - [Hunt for AI app consent outside approval](02-Hunting-for-Rogue-AI/hunt-for-ai-app-consent-outside-approval.md)
@@ -41,12 +45,6 @@ This index covers the current Pacific calendar date and the previous two days. O
 - [Scope an AI-assisted Bedrock invocation hunt](01-How-to-Hunt-with-AI/scope-an-ai-assisted-bedrock-invocation-hunt.md)
 - [Align Bedrock invocation metrics for a hunt](01-How-to-Hunt-with-AI/align-bedrock-invocation-metric-evidence.md)
 - [Corroborate a Bedrock invocation spike with audit evidence](01-How-to-Hunt-with-AI/corroborate-bedrock-invocation-spikes-with-audit-evidence.md)
-
-### 2026-12-07
-
-- [Detect unapproved local inference process starts](05-Rogue-AI-Detection/detect-unapproved-local-inference-processes.md)
-- [Detect local inference listeners outside approved scope](05-Rogue-AI-Detection/detect-local-inference-listener-scope.md)
-- [Detect completed local inference outside caller scope](05-Rogue-AI-Detection/detect-out-of-scope-local-inference-requests.md)
 
 ## Publishing workflow
 

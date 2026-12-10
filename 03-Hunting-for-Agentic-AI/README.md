@@ -9,3 +9,4 @@ Put hunt plans and case studies here. Place reusable signals in [Agentic AI Dete
 - [Scope a hunt for Microsoft Entra agent activity](scope-an-entra-agent-activity-hunt.md)
 - [Link Entra agent sign-ins to Microsoft Graph requests](link-entra-agent-sign-ins-to-graph-requests.md)
 - [Validate outcomes of linked Microsoft Graph requests](validate-linked-microsoft-graph-actions.md)
+- [Hunt for unexpected AI-agent handoffs](hunt-for-unexpected-agent-handoffs.md)

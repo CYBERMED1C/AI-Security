@@ -33,6 +33,7 @@ This index covers the current Pacific calendar date and the previous two days. O
 ### 2026-12-10
 
 - [Hunt for unexpected AI-agent handoffs](03-Hunting-for-Agentic-AI/hunt-for-unexpected-agent-handoffs.md)
+- [Hunt for agent tool actions after rejected approval](03-Hunting-for-Agentic-AI/hunt-for-tool-actions-after-rejected-approval.md)
 
 ### 2026-12-09
 

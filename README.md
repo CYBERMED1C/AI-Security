@@ -34,6 +34,7 @@ This index covers the current Pacific calendar date and the previous two days. O
 
 - [Hunt for AI app consent outside approval](02-Hunting-for-Rogue-AI/hunt-for-ai-app-consent-outside-approval.md)
 - [Hunt for AI browser extensions outside approval](02-Hunting-for-Rogue-AI/hunt-for-ai-browser-extensions-outside-approval.md)
+- [Project idea: AI app approval gap checker](06-AI-Security-Project-Ideas/ai-app-approval-gap-checker.md)
 
 ### 2026-12-08
 

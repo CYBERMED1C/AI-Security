@@ -9,3 +9,4 @@ Put hunt plans, read-only queries, and case studies here. Place reusable alert l
 - [Scope a hunt for unapproved AI web activity](scope-an-unapproved-ai-web-activity-hunt.md)
 - [Validate network evidence for an AI app hunt](validate-ai-app-network-evidence.md)
 - [Verify upload outcomes during an AI app hunt](verify-ai-upload-outcomes.md)
+- [Hunt for AI app consent outside approval](hunt-for-ai-app-consent-outside-approval.md)

@@ -10,3 +10,4 @@ Put hunt plans, read-only queries, and case studies here. Place reusable alert l
 - [Validate network evidence for an AI app hunt](validate-ai-app-network-evidence.md)
 - [Verify upload outcomes during an AI app hunt](verify-ai-upload-outcomes.md)
 - [Hunt for AI app consent outside approval](hunt-for-ai-app-consent-outside-approval.md)
+- [Hunt for AI browser extensions outside approval](hunt-for-ai-browser-extensions-outside-approval.md)

@@ -10,3 +10,4 @@ For a hypothesis-driven investigation, use [Hunting for Agentic AI](../03-Huntin
 - [Detect duplicate effects from one AI-agent action](detect-duplicate-agent-action-effects.md)
 - [Detect new permissions on an Entra agent identity](detect-new-entra-agent-permissions.md)
 - [Detect Security Copilot agent trigger changes](detect-security-copilot-trigger-changes.md)
+- [Detect tool effects in guardrail-rejected agent runs](detect-tool-effects-in-guardrail-rejected-runs.md)

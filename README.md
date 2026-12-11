@@ -32,6 +32,7 @@ This index covers the current Pacific calendar date and the previous two days. O
 
 ### 2026-12-11
 
+- [Detect tool effects in guardrail-rejected agent runs](04-Agentic-AI-Detection/detect-tool-effects-in-guardrail-rejected-runs.md)
 - [Detect Security Copilot agent trigger changes](04-Agentic-AI-Detection/detect-security-copilot-trigger-changes.md)
 - [Detect new permissions on an Entra agent identity](04-Agentic-AI-Detection/detect-new-entra-agent-permissions.md)
 

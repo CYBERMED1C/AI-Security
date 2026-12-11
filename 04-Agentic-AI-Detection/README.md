@@ -8,3 +8,4 @@ For a hypothesis-driven investigation, use [Hunting for Agentic AI](../03-Huntin
 
 - [Detect repeated AI-agent tool failures](detect-repeated-agent-tool-failures.md)
 - [Detect duplicate effects from one AI-agent action](detect-duplicate-agent-action-effects.md)
+- [Detect new permissions on an Entra agent identity](detect-new-entra-agent-permissions.md)

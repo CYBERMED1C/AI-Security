@@ -30,6 +30,10 @@ A **hunt** is a focused investigation of past activity. A **detection** is a rul
 
 This index covers the current Pacific calendar date and the previous two days. Older entries remain in their sections with their original Published dates.
 
+### 2026-12-11
+
+- [Detect new permissions on an Entra agent identity](04-Agentic-AI-Detection/detect-new-entra-agent-permissions.md)
+
 ### 2026-12-10
 
 - [Hunt for unexpected AI-agent handoffs](03-Hunting-for-Agentic-AI/hunt-for-unexpected-agent-handoffs.md)
@@ -41,12 +45,6 @@ This index covers the current Pacific calendar date and the previous two days. O
 - [Hunt for AI app consent outside approval](02-Hunting-for-Rogue-AI/hunt-for-ai-app-consent-outside-approval.md)
 - [Hunt for AI browser extensions outside approval](02-Hunting-for-Rogue-AI/hunt-for-ai-browser-extensions-outside-approval.md)
 - [Project idea: AI app approval gap checker](06-AI-Security-Project-Ideas/ai-app-approval-gap-checker.md)
-
-### 2026-12-08
-
-- [Scope an AI-assisted Bedrock invocation hunt](01-How-to-Hunt-with-AI/scope-an-ai-assisted-bedrock-invocation-hunt.md)
-- [Align Bedrock invocation metrics for a hunt](01-How-to-Hunt-with-AI/align-bedrock-invocation-metric-evidence.md)
-- [Corroborate a Bedrock invocation spike with audit evidence](01-How-to-Hunt-with-AI/corroborate-bedrock-invocation-spikes-with-audit-evidence.md)
 
 ## Publishing workflow
 

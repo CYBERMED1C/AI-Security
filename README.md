@@ -32,6 +32,7 @@ This index covers the current Pacific calendar date and the previous two days. O
 
 ### 2026-12-11
 
+- [Detect Security Copilot agent trigger changes](04-Agentic-AI-Detection/detect-security-copilot-trigger-changes.md)
 - [Detect new permissions on an Entra agent identity](04-Agentic-AI-Detection/detect-new-entra-agent-permissions.md)
 
 ### 2026-12-10

@@ -11,3 +11,4 @@ Repeatable signals for unsanctioned AI activity and approved AI workflows operat
 - [Detect local inference listeners outside approved scope](detect-local-inference-listener-scope.md)
 - [Detect completed local inference outside caller scope](detect-out-of-scope-local-inference-requests.md)
 - [Detect Bedrock Mantle inference outside approved scope](detect-bedrock-mantle-inference-outside-scope.md)
+- [Detect Foundry model deployments outside approval](detect-foundry-model-deployments-outside-approval.md)

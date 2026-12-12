@@ -32,6 +32,7 @@ This index covers the current Pacific calendar date and the previous two days. O
 
 ### 2026-12-12
 
+- [Project idea: cloud AI evidence coverage checker](06-AI-Security-Project-Ideas/cloud-ai-evidence-coverage-checker.md)
 - [Detect Foundry model deployments outside approval](05-Rogue-AI-Detection/detect-foundry-model-deployments-outside-approval.md)
 - [Detect Bedrock Mantle inference outside approved scope](05-Rogue-AI-Detection/detect-bedrock-mantle-inference-outside-scope.md)
 
